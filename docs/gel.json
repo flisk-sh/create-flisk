@@ -14,6 +14,8 @@
     "release-integrity": "block",
     "tests-with-change": "block"
   },
+  "status": "experimental",
+  "owner": "@odykyi",
   "five_second": {
     "rendered": {
       "result": "bench/five-second.json",
