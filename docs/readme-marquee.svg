@@ -1,0 +1,54 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1400 150" fill="none">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1400" y2="150" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#0c0b0a"/>
+      <stop offset=".48" stop-color="#10151b"/>
+      <stop offset="1" stop-color="#0c0b0a"/>
+    </linearGradient>
+    <linearGradient id="stroke" x1="122" y1="75" x2="1278" y2="75" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#60a5fa"/>
+      <stop offset=".5" stop-color="#a7f3d0"/>
+      <stop offset="1" stop-color="#f9a8d4"/>
+    </linearGradient>
+    <filter id="shadow" x="0" y="0" width="1400" height="150" filterUnits="userSpaceOnUse" color-interpolation-filters="sRGB">
+      <feDropShadow dx="0" dy="20" stdDeviation="20" flood-color="#000" flood-opacity=".32"/>
+    </filter>
+  </defs>
+
+  <rect width="1400" height="150" rx="20" fill="url(#bg)"/>
+  <path d="M80 75H1320" stroke="url(#stroke)" stroke-opacity=".35"/>
+  <g filter="url(#shadow)" font-family="Geist, ui-sans-serif, system-ui, sans-serif" font-size="22" font-weight="700">
+    <g transform="translate(92 45)">
+      <rect width="106" height="60" rx="30" fill="#f7f4ee"/>
+      <text x="53" y="38" text-anchor="middle" fill="#10100e">Bun</text>
+    </g>
+    <g transform="translate(218 45)">
+      <rect width="126" height="60" rx="30" fill="#ffffff" fill-opacity=".08" stroke="#ffffff" stroke-opacity=".16"/>
+      <text x="63" y="38" text-anchor="middle" fill="#f7f4ee">Node.js</text>
+    </g>
+    <g transform="translate(364 45)">
+      <rect width="154" height="60" rx="30" fill="#ffffff" fill-opacity=".08" stroke="#ffffff" stroke-opacity=".16"/>
+      <text x="77" y="38" text-anchor="middle" fill="#93c5fd">TypeScript</text>
+    </g>
+    <g transform="translate(538 45)">
+      <rect width="128" height="60" rx="30" fill="#ffffff" fill-opacity=".08" stroke="#ffffff" stroke-opacity=".16"/>
+      <text x="64" y="38" text-anchor="middle" fill="#a7f3d0">Docker</text>
+    </g>
+    <g transform="translate(686 45)">
+      <rect width="128" height="60" rx="30" fill="#ffffff" fill-opacity=".08" stroke="#ffffff" stroke-opacity=".16"/>
+      <text x="64" y="38" text-anchor="middle" fill="#f7f4ee">Traefik</text>
+    </g>
+    <g transform="translate(834 45)">
+      <rect width="96" height="60" rx="30" fill="#ffffff" fill-opacity=".08" stroke="#ffffff" stroke-opacity=".16"/>
+      <text x="48" y="38" text-anchor="middle" fill="#f9a8d4">Tilt</text>
+    </g>
+    <g transform="translate(950 45)">
+      <rect width="124" height="60" rx="30" fill="#ffffff" fill-opacity=".08" stroke="#ffffff" stroke-opacity=".16"/>
+      <text x="62" y="38" text-anchor="middle" fill="#f7f4ee">Prisma</text>
+    </g>
+    <g transform="translate(1094 45)">
+      <rect width="194" height="60" rx="30" fill="#ffffff" fill-opacity=".08" stroke="#ffffff" stroke-opacity=".16"/>
+      <text x="97" y="38" text-anchor="middle" fill="#d9f99d">NATS + Playwright</text>
+    </g>
+  </g>
+</svg>

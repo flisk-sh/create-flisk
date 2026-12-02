@@ -1,0 +1,48 @@
+{
+  "name": "create-flisk",
+  "version": "0.1.2",
+  "type": "module",
+  "description": "Find the Flisk project scaffolder for local-first microservice stacks.",
+  "bin": {
+    "create-flisk": "bin/create-flisk.js"
+  },
+  "scripts": {
+    "dev": "vite --host 127.0.0.1",
+    "build": "vite build",
+    "preview": "vite preview --host 127.0.0.1",
+    "test": "node --test --test-concurrency=1 test/package.test.mjs",
+    "test:browser": "node --test test/reduced-motion.test.mjs"
+  },
+  "devDependencies": {
+    "@vitejs/plugin-react": "latest",
+    "gsap": "latest",
+    "lucide-react": "latest",
+    "playwright": "1.65.2",
+    "react": "latest",
+    "react-dom": "latest",
+    "typescript": "latest",
+    "vite": "latest"
+  },
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/flisk-sh/create-flisk.git"
+  },
+  "homepage": "https://github.com/flisk-sh/create-flisk#readme",
+  "bugs": {
+    "url": "https://github.com/flisk-sh/create-flisk/issues"
+  },
+  "files": [
+    "bin/create-flisk.js"
+  ],
+  "publishConfig": {
+    "access": "public"
+  },
+  "keywords": [
+    "flisk",
+    "flisk",
+    "landing-page",
+    "local-first",
+    "microservices"
+  ]
+}

@@ -1,0 +1,67 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1400 520" fill="none">
+  <defs>
+    <radialGradient id="glowA" cx="0" cy="0" r="1" gradientUnits="userSpaceOnUse" gradientTransform="translate(280 92) rotate(48) scale(560 360)">
+      <stop stop-color="#2563eb" stop-opacity=".58"/>
+      <stop offset="1" stop-color="#2563eb" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="glowB" cx="0" cy="0" r="1" gradientUnits="userSpaceOnUse" gradientTransform="translate(1090 118) rotate(128) scale(520 340)">
+      <stop stop-color="#14b8a6" stop-opacity=".44"/>
+      <stop offset="1" stop-color="#14b8a6" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="panel" x1="134" y1="132" x2="1224" y2="426" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#111827" stop-opacity=".94"/>
+      <stop offset="1" stop-color="#05070a" stop-opacity=".96"/>
+    </linearGradient>
+    <linearGradient id="line" x1="171" y1="360" x2="1228" y2="359" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#60a5fa" stop-opacity="0"/>
+      <stop offset=".18" stop-color="#60a5fa"/>
+      <stop offset=".53" stop-color="#a7f3d0"/>
+      <stop offset=".86" stop-color="#f9a8d4"/>
+      <stop offset="1" stop-color="#f9a8d4" stop-opacity="0"/>
+    </linearGradient>
+    <filter id="softShadow" x="88" y="85" width="1234" height="386" filterUnits="userSpaceOnUse" color-interpolation-filters="sRGB">
+      <feDropShadow dx="0" dy="32" stdDeviation="32" flood-color="#000000" flood-opacity=".42"/>
+    </filter>
+    <pattern id="grid" width="34" height="34" patternUnits="userSpaceOnUse">
+      <path d="M34 0H0V34" stroke="#ffffff" stroke-opacity=".055"/>
+    </pattern>
+  </defs>
+
+  <rect width="1400" height="520" rx="24" fill="#0c0b0a"/>
+  <rect width="1400" height="520" rx="24" fill="url(#grid)"/>
+  <rect width="1400" height="520" rx="24" fill="url(#glowA)"/>
+  <rect width="1400" height="520" rx="24" fill="url(#glowB)"/>
+
+  <g opacity=".18">
+    <circle cx="120" cy="430" r="120" fill="#f7f4ee"/>
+    <circle cx="1290" cy="76" r="90" fill="#f7f4ee"/>
+  </g>
+
+  <g filter="url(#softShadow)">
+    <rect x="126" y="104" width="1148" height="320" rx="22" fill="url(#panel)" stroke="#ffffff" stroke-opacity=".14"/>
+    <path d="M126 158H1274" stroke="#ffffff" stroke-opacity=".1"/>
+    <circle cx="162" cy="132" r="7" fill="#fb7185"/>
+    <circle cx="188" cy="132" r="7" fill="#facc15"/>
+    <circle cx="214" cy="132" r="7" fill="#34d399"/>
+    <text x="248" y="137" fill="#f7f4ee" fill-opacity=".52" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="14">create-flisk</text>
+
+    <text x="166" y="226" fill="#ffffff" font-family="Geist, ui-sans-serif, system-ui, sans-serif" font-size="66" font-weight="800" letter-spacing="-1">
+      Forge Flisk
+    </text>
+    <text x="166" y="274" fill="#f7f4ee" fill-opacity=".76" font-family="Geist, ui-sans-serif, system-ui, sans-serif" font-size="26" font-weight="500">
+      The fastest way to start a real local-first stack.
+    </text>
+
+    <rect x="166" y="310" width="402" height="58" rx="12" fill="#05070a" stroke="#ffffff" stroke-opacity=".16"/>
+    <text x="190" y="346" fill="#d9f99d" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="15">npx create-microservices</text>
+    <path d="M168 390H1232" stroke="url(#line)" stroke-width="2"/>
+
+    <g transform="translate(742 197)">
+      <rect x="0" y="0" width="412" height="150" rx="16" fill="#ffffff" fill-opacity=".045" stroke="#ffffff" stroke-opacity=".12"/>
+      <text x="28" y="43" fill="#93c5fd" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="16">$ choose stack defaults</text>
+      <text x="28" y="76" fill="#a7f3d0" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="16">runtime: Bun + Node.js</text>
+      <text x="28" y="109" fill="#f7f4ee" fill-opacity=".72" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="16">infra: Docker - Traefik - Tilt</text>
+      <text x="28" y="142" fill="#f9a8d4" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="16">ready in 4.6s</text>
+    </g>
+  </g>
+</svg>
