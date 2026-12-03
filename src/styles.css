@@ -607,6 +607,11 @@ button { font: inherit; }
 }
 
 @media (prefers-reduced-motion: reduce) {
+  .reveal-word {
+    opacity: 1;
+    transform: none;
+  }
+
   *, *::before, *::after {
     animation: none !important;
     scroll-behavior: auto !important;

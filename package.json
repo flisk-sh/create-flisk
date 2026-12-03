@@ -10,12 +10,14 @@
     "dev": "vite --host 127.0.0.1",
     "build": "vite build",
     "preview": "vite preview --host 127.0.0.1",
-    "test": "node --test --test-concurrency=1 test/package.test.mjs"
+    "test": "node --test --test-concurrency=1 test/package.test.mjs",
+    "test:browser": "node --test test/reduced-motion.test.mjs"
   },
   "devDependencies": {
     "@vitejs/plugin-react": "latest",
     "gsap": "latest",
     "lucide-react": "latest",
+    "playwright": "1.65.2",
     "react": "latest",
     "react-dom": "latest",
     "typescript": "latest",

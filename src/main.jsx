@@ -55,11 +55,23 @@ const terminalLines = [
   'ready - stack live in 4.6s'
 ];
 
+const reducedMotionQuery = '(prefers-reduced-motion: reduce)';
+
 function App() {
   const [copied, setCopied] = useState(false);
+  const [reducedMotion, setReducedMotion] = useState(() => window.matchMedia(reducedMotionQuery).matches);
   const terminalRef = useRef(null);
 
   useEffect(() => {
+    const preference = window.matchMedia(reducedMotionQuery);
+    const updatePreference = () => setReducedMotion(preference.matches);
+    preference.addEventListener('change', updatePreference);
+    updatePreference();
+    return () => preference.removeEventListener('change', updatePreference);
+  }, []);
+
+  useEffect(() => {
+    if (reducedMotion) return;
     // gsap loads after first paint so it stays out of the first-load JS
     let ctx;
     let cancelled = false;
@@ -125,11 +137,11 @@ function App() {
       cancelled = true;
       if (ctx) ctx.revert();
     };
-  }, []);
+  }, [reducedMotion]);
 
   useEffect(() => {
     const node = terminalRef.current;
-    if (!node) return;
+    if (reducedMotion || !node) return;
 
     node.innerHTML = '';
     let lineIndex = 0;
@@ -157,7 +169,7 @@ function App() {
     }, 22);
 
     return () => window.clearInterval(timer);
-  }, []);
+  }, [reducedMotion]);
 
   const copyCommand = async () => {
     await navigator.clipboard.writeText(command);
@@ -203,7 +215,11 @@ function App() {
 
         <div className="console-card">
           <div className="console-top"><i /><i /><i /><span>create-flisk</span></div>
-          <div className="console-body" ref={terminalRef} />
+          {reducedMotion ? (
+            <div className="console-body" key="static">
+              {terminalLines.map((line) => <div className="terminal-line" key={line}>{line}</div>)}
+            </div>
+          ) : <div className="console-body" key="animated" ref={terminalRef} />}
         </div>
       </section>
 
