@@ -8,6 +8,7 @@ import { after, before, test } from 'node:test';
 const manifest = JSON.parse(readFileSync(new URL('../package.json', import.meta.url), 'utf8'));
 const dir = mkdtempSync(join(tmpdir(), 'create-flisk-test-'));
 const env = { ...process.env, npm_config_cache: join(dir, 'cache') };
+const shell = process.platform === 'win32';
 /** @type {{ name: string, filename: string, files: { path: string }[] }} */
 let report;
 
@@ -17,6 +18,7 @@ before(() => {
     cwd: new URL('..', import.meta.url),
     encoding: 'utf8',
     env,
+    shell,
   });
   const reports = JSON.parse(output);
   report = Array.isArray(reports) ? reports[0] : Object.values(reports)[0];
@@ -28,6 +30,7 @@ test('npm can run the packed executable and it points to the Flisk scaffolder', 
     cwd: dir,
     encoding: 'utf8',
     env,
+    shell,
   });
   assert.match(output, /npx create-microservices\b/);
 });
