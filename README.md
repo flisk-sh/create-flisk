@@ -113,10 +113,11 @@ create-flisk/
 
 | Layer | Choice |
 | --- | --- |
-| App shell | React + Vite |
-| Motion | GSAP + ScrollTrigger |
-| Icons | Lucide React |
+| App shell | React (`19.3.0`) + Vite (`8.3.0`) |
+| Motion | GSAP (`3.15.0`) + ScrollTrigger |
+| Icons | Lucide React (`1.45.0`) |
 | Styling | Plain CSS with responsive layout and custom effects |
+| Tooling | TypeScript (`7.0.2`), Playwright (`1.65.2`) |
 | Build output | Static assets in `dist/` |
 | Deployment | GitHub Pages |
 
