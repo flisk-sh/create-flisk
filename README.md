@@ -13,7 +13,7 @@
   &nbsp;&nbsp;/&nbsp;&nbsp;
   <a href="#ship-it">Ship it</a>
   &nbsp;&nbsp;/&nbsp;&nbsp;
-  <a href="https://github.com/flisk-sh/flisk">Flisk CLI</a>
+  <a href="https://github.com/flisk-sh/flisk-cli">Flisk CLI</a>
 </p>
 
 <br>
@@ -28,7 +28,7 @@ It presents the generated stack story in one focused React/Vite experience: Bun,
   <img src="docs/readme-marquee.svg" alt="Bun, Node.js, TypeScript, Docker, Traefik, Tilt, Prisma, PostgreSQL, NATS JetStream, Infisical, Playwright, and AGENTS.md" width="100%">
 </p>
 
-> ⭐ **This page showcases [Flisk CLI](https://github.com/flisk-sh/flisk).** If you like it, [star flisk on GitHub](https://github.com/flisk-sh/flisk) so other developers can find it.
+> ⭐ **This page showcases [Flisk CLI](https://github.com/flisk-sh/flisk-cli).** If you like it, [star flisk on GitHub](https://github.com/flisk-sh/flisk-cli) so other developers can find it.
 
 ---
 
@@ -175,7 +175,7 @@ The product promise is intentionally direct: start small, keep the whole landsca
 <p align="center">
   <a href="https://github.com/flisk-sh">Flisk</a>
   &nbsp;&nbsp;/&nbsp;&nbsp;
-  <a href="https://github.com/flisk-sh/flisk">Flisk CLI</a>
+  <a href="https://github.com/flisk-sh/flisk-cli">Flisk CLI</a>
   &nbsp;&nbsp;/&nbsp;&nbsp;
   <a href="https://github.com/flisk-sh/create-flisk">Repository</a>
   &nbsp;&nbsp;/&nbsp;&nbsp;
