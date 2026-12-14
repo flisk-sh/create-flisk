@@ -219,3 +219,5 @@ The registry release workflow runs only for a published GitHub Release. Before t
 Create a release from a matching version tag after updating `package.json` and `package-lock.json`. The Pages workflow remains separate and continues to deploy on pushes to `main`.
 
 If one registry publish succeeds and the other fails, use the retained `create-flisk-package` workflow artifact to identify the exact package archive and version. Retry only the registry that failed if it accepts that version; otherwise increment the version and publish a new release to both registries.
+
+See [CONTRIBUTING.md](CONTRIBUTING.md) for setup, checks, and pull requests.
