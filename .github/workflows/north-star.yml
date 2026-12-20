@@ -22,4 +22,4 @@ jobs:
     with:
       gel_ref: 382f39a61785c15f0f3cab97ee4afdb83a2cc08f
       timeout: 20
-      setup: npm ci
+      setup: npm ci --ignore-scripts
