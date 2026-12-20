@@ -17,8 +17,6 @@ on:
 # with an npm token before the trusted publisher can take over.
 permissions:
   contents: read
-  packages: write
-  id-token: write # npm trusted publishing
 
 concurrency:
   group: package-release-${{ github.event.release.tag_name }}
@@ -33,6 +31,10 @@ jobs:
       checks: read
 
   publish:
+    permissions:
+      contents: read
+      packages: write
+      id-token: write # npm trusted publishing
     needs: release-gate
     runs-on: ubuntu-latest
     steps:
