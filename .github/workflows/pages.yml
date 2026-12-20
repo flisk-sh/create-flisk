@@ -48,7 +48,7 @@ jobs:
   # The deployed site answers before the run counts as green.
   health:
     needs: deploy
-    uses: flisk-sh/.github/.github/workflows/deploy-health.yml@b5eeea945364038cd2143e9676b77fc9af293dfa # v1.4.0
+    uses: flisk-sh/.github/.github/workflows/deploy-health.yml@f4a7cf54a888162729b0710bfbc54e92b0128c80 # v1.5.0
     permissions:
       contents: read
     with:
