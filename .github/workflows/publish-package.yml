@@ -17,15 +17,25 @@ on:
 # with an npm token before the trusted publisher can take over.
 permissions:
   contents: read
-  packages: write
-  id-token: write # npm trusted publishing
 
 concurrency:
   group: package-release-${{ github.event.release.tag_name }}
   cancel-in-progress: false
 
 jobs:
+  release-gate:
+    name: release-gate
+    uses: flisk-sh/.github/.github/workflows/release-gate.yml@main
+    permissions:
+      contents: read
+      checks: read
+
   publish:
+    permissions:
+      contents: read
+      packages: write
+      id-token: write # npm trusted publishing
+    needs: release-gate
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262 # v4
