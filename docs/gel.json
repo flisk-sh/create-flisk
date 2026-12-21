@@ -83,7 +83,7 @@
   "owner": "@odykyi",
   "five_second": {
     "rendered": {
-      "result": "bench/five-second.json",
+      "result": "docs/bench/five-second.json",
       "max_age_days": 30
     },
     "pages": []
@@ -97,7 +97,7 @@
     },
     "result": "docs/north-star/result.json",
     "evidence": "docs/north-star/README.md",
-    "measure": "node bench/north-star.mjs",
+    "measure": "node docs/bench/north-star.mjs",
     "max_age_days": 90
   }
 }
