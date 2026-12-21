@@ -11,10 +11,10 @@ test("measures the bundle when the checkout path contains spaces and a percent s
 }, (t) => {
   const root = mkdtempSync(join(tmpdir(), "create-flisk north star % "));
   t.after(() => rmSync(root, { recursive: true, force: true }));
-  mkdirSync(join(root, "bench"));
+  mkdirSync(join(root, "docs", "bench"), { recursive: true });
   mkdirSync(join(root, "dist"));
   mkdirSync(join(root, "node_modules", ".bin"), { recursive: true });
-  copyFileSync(new URL("./north-star.mjs", import.meta.url), join(root, "bench", "north-star.mjs"));
+  copyFileSync(new URL("./north-star.mjs", import.meta.url), join(root, "docs", "bench", "north-star.mjs"));
 
   const entry = "console.log('ready');";
   writeFileSync(join(root, "dist", "index.html"), '<script src="/create-flisk/entry.js"></script>');
@@ -23,6 +23,6 @@ test("measures the bundle when the checkout path contains spaces and a percent s
     mode: 0o755,
   });
 
-  const output = execFileSync(process.execPath, [join(root, "bench", "north-star.mjs")], { encoding: "utf8" });
+  const output = execFileSync(process.execPath, [join(root, "docs", "bench", "north-star.mjs")], { encoding: "utf8" });
   assert.equal(JSON.parse(output).value, Math.round((gzipSync(entry).length / 1024) * 100) / 100);
 });
