@@ -49,7 +49,7 @@ jobs:
 
       # Trusted publishing needs an npm CLI that speaks OIDC; the bundled npm is too old.
       - name: Update npm for trusted publishing
-        run: npm install --global npm@12.2.0
+        run: npm install --ignore-scripts --global npm@12.2.0
 
       - name: Install and build
         run: |
