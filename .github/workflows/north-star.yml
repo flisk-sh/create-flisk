@@ -18,7 +18,7 @@ jobs:
   measure:
     permissions:
       contents: write
-    uses: flisk-sh/gel/.github/workflows/north-star.yml@382f39a61785c15f0f3cab97ee4afdb83a2cc08f # main, north-star keeps a measure's failure (gel#68)
+    uses: flisk-sh/gel/.github/workflows/north-star.yml@1be250eb318de025602a37eb32e50fb6d5913199 # main, north-star keeps a measure's failure (gel#68)
     with:
       gel_ref: 382f39a61785c15f0f3cab97ee4afdb83a2cc08f
       timeout: 20
