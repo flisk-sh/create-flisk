@@ -185,6 +185,10 @@ The product promise is intentionally direct: start small, keep the whole landsca
 
 ---
 
+## Privacy
+
+The site loads the Flisk Sans typeface from GitHub (raw.githubusercontent.com, with its stylesheet from flisk.si), so GitHub receives your IP address.
+
 ## Package Registries
 
 The `create-flisk` package on npm and `@flisk-sh/create-flisk` on GitHub Packages contain a small executable that points users to `npx create-microservices`. The package does not generate projects itself or include the landing page. Clone this repository to build or reuse the website.

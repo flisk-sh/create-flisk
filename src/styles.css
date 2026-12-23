@@ -1,9 +1,9 @@
-@import url('https://api.fontshare.com/v2/css?f[]=geist@400,500,600,700,800&display=swap');
-
 :root {
   color: #f7f4ee;
   background: #0c0b0a;
-  font-family: 'Geist', ui-sans-serif, system-ui, sans-serif;
+  font-family: 'Flisk Sans', ui-sans-serif, system-ui, sans-serif;
+  font-weight: 400;
+  letter-spacing: normal;
   font-synthesis: none;
   text-rendering: optimizeLegibility;
   -webkit-font-smoothing: antialiased;
@@ -14,6 +14,7 @@ html { scroll-behavior: smooth; }
 body { margin: 0; overflow-x: hidden; background: #0c0b0a; }
 a { color: inherit; text-decoration: none; }
 button { font: inherit; }
+h1, h2, h3 { font-weight: 450; letter-spacing: -0.016em; }
 
 .site-shell {
   width: 100%;
@@ -130,8 +131,8 @@ button { font: inherit; }
   color: #fff;
   font-size: clamp(3.1rem, 6.2vw, 6.8rem);
   line-height: 0.94;
-  letter-spacing: 0;
-  font-weight: 800;
+  letter-spacing: -0.016em;
+  font-weight: 450;
 }
 
 .inline-image {
@@ -301,7 +302,7 @@ button { font: inherit; }
   padding: 0 1.2rem;
   color: rgba(247, 244, 238, 0.72);
   font-size: clamp(1.3rem, 3.4vw, 3.2rem);
-  font-weight: 800;
+  font-weight: 450;
   white-space: nowrap;
 }
 
@@ -330,8 +331,8 @@ button { font: inherit; }
   color: #fff;
   font-size: clamp(2.35rem, 5vw, 5.5rem);
   line-height: 0.98;
-  letter-spacing: 0;
-  font-weight: 800;
+  letter-spacing: -0.016em;
+  font-weight: 450;
 }
 
 .section-head p,
@@ -415,7 +416,7 @@ button { font: inherit; }
   margin: 0;
   color: #fff;
   font-size: clamp(1.25rem, 2vw, 2.15rem);
-  letter-spacing: 0;
+  letter-spacing: -0.016em;
 }
 
 .tile-content p {
