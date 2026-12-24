@@ -82,7 +82,8 @@
     "third-party-hosts": "report",
     "workflow-pipe-to-shell": "report",
     "shared-files": "report",
-    "shared-legal-pages": "report"
+    "shared-legal-pages": "report",
+    "crawl-loop": "report"
   },
   "status": "experimental",
   "owner": "@odykyi",
