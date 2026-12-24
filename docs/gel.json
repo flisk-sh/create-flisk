@@ -83,7 +83,8 @@
     "workflow-pipe-to-shell": "report",
     "shared-files": "report",
     "shared-legal-pages": "report",
-    "crawl-loop": "report"
+    "crawl-loop": "report",
+    "redundant-npm-install": "report"
   },
   "status": "experimental",
   "owner": "@odykyi",
