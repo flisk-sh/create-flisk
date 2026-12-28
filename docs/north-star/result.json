@@ -1,8 +1,8 @@
 {
- "value": 72.9,
+ "value": 72.66,
  "baseline": 118.95,
  "unit": "kB gzip of first-load JS",
- "measuredAt": "2026-12-21T13:19:53.162Z",
- "run": "https://github.com/flisk-sh/create-flisk/actions/runs/50809624008",
- "commit": "eda2ff025029c9c97829c7880be36bb4b430bf12"
+ "measuredAt": "2026-12-28T14:38:58.760Z",
+ "run": "https://github.com/flisk-sh/create-flisk/actions/runs/52317196556",
+ "commit": "dcdaa281d6b01c4f88bc24ef0df729cc40e5d0af"
 }
